@@ -1,0 +1,5 @@
+[eval exp="f._system_preview_ks='scene1.ks'"] 
+[preload  storage="./data/bgimage/181_20260703224121.png"  ]
+[preload  storage="./data/bgimage/181_20260704021046.png"  ]
+[preload  storage="./data/bgimage/181_20260704021053.png"  ]
+[return] 
